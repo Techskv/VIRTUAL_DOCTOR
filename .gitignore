@@ -1,0 +1,25 @@
+# Environments
+venv/
+.env
+Pipfile.lock
+
+# Binary and Large Folders
+ffmpeg/
+ffmpeg-7.1.1/
+portaudio/
+.gradio/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local Assets
+*.mp3
+*.wav
+*.pdf
+*.zip
+*.docx
+
+# IDEs
+.vscode/
+.idea/
